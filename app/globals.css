@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand-cyan: #bee9e8;
+    --brand-cream: #fef9c3;
+    --brand-orange: #f3a64b;
+    --brand-burgundy: #4e2a31;
+    --brand-burgundy-dark: #3a1f24;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--brand-cream);
+    color: var(--brand-burgundy);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .hero-gradient {
+    background: linear-gradient(
+      135deg,
+      var(--brand-cyan) 0%,
+      var(--brand-cream) 45%,
+      var(--brand-orange) 100%
+    );
+  }
+}
